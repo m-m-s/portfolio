@@ -29,7 +29,7 @@ export const aboutParagraphs: AboutPart[][] = [
     ", which says more about how people behave than we give it credit for.",
   ],
   [
-    "Previously, I spent seven years working on consumer products, tech, and business software, at agencies, a consultancy, and a handful of startups. I’ve run campaigns in over 30 markets, worked on strategy with leadership teams, and set up a startup’s marketing from the ground up. Along the way I learned how to think through what users need, what clients are trying to achieve, and how to get product, design, and sales on the same page.",
+    "Before I started writing code, I spent seven years working on consumer products, tech, and business software, at agencies, a consultancy, and a handful of startups. I’ve run campaigns in over 30 markets, worked on strategy with leadership teams, and set up a startup’s marketing from the ground up. Along the way I learned how to think through what users need, what clients are trying to achieve, and how to get product, design, and sales on the same page.",
   ],
   [
     "When I’m not coding, I’m usually ",
