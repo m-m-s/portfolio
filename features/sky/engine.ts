@@ -414,6 +414,10 @@ export class SkyEngine {
     return { width: this.W, height: this.H };
   }
 
+  get element() {
+    return this.canvas;
+  }
+
   // Only lines up when both skies were built from the same seed at the same size.
   matchDrift(other: SkyEngine) {
     const paused = !other.raf && other.stoppedAt;

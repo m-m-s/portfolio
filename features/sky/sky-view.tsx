@@ -68,10 +68,15 @@ export function LookOutsideProvider({
     const c = canvas.current;
     if (!open || !c) return;
     const shared = home();
-    if (shared) {
-      c.style.width = `${shared.size.width}px`;
-      c.style.height = `${shared.size.height}px`;
-    }
+    const fit = () => {
+      if (!shared) return;
+      const { width, height } = shared.element.getBoundingClientRect();
+      c.style.width = `${width}px`;
+      c.style.height = `${height}px`;
+    };
+    fit();
+    const follow = new ResizeObserver(fit);
+    if (shared) follow.observe(shared.element);
     const e = new SkyEngine(c);
     e.setInteractive(true);
     e.setActive(true);
@@ -81,6 +86,7 @@ export function LookOutsideProvider({
       setReady(true);
     });
     return () => {
+      follow.disconnect();
       e.destroy();
       engine.current = null;
       setReady(false);
